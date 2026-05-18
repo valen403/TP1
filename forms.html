@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form method="post">
+      <fieldset>
+        <legend>Tu informacion</legend>
+        <label for="Nombre">Nombre:</label>
+        <input
+          type="text"
+          id="Nombre"
+          name="nombre"
+          required
+          placeholder="ej:joe"
+        />
+        <label for="Apellido">Apellido:</label>
+        <input
+          type="text"
+          id="Apellido"
+          name="apellido"
+          required
+          placeholder="doe"
+        />
+        <label for="Gmail">Gmail:</label>
+        <input
+          type="email"
+          name="gmail"
+          id="Gmail"
+          required
+          placeholder="hskjhsajkdh@gmail.com"
+        />
+        <label for="Telefono">Telefono:</label>
+        <input
+          type="tel"
+          name="telefono"
+          id="Telefono"
+          placeholder="ej:3368904327"
+          pattern="[1-9]{10-15}"
+          required
+        />
+        <label for="dni">DNI:</label>
+        <input
+          type="text"
+          id="dni"
+          name="dni"
+          placeholder="Ej: 12345678"
+          pattern="[1-9]{7,8}"
+          title="El DNI debe contener entre 7 y 8 números, sin puntos ni espacios."
+          required
+        />
+      </fieldset>
+      <fieldset>
+        <legend>vehiculo</legend>
+        <label for="TDV">Tipo de vehiculo</label>
+        <select name="tdv" id="TDV" required>
+          <option value="">----seleccione su tipo----</option>
+          <option value="Empresarial">Empresarial</option>
+          <option value="Viajero">viajero</option>
+        </select>
+        <label for="SM">Seleccione su modelo:</label>
+        <select name="sm" id="SM">
+          <option value="">----seleccione su Modelo----</option>
+          <option value="Fiat">Fiat Cronos</option>
+          <option value="Chevrolet">Chevrolet Onix Plus</option>
+          <option value="Volkswagen">Volkswagen Virtus</option>
+        </select>
+        <label for="FR">Fecha de retiro:</label>
+        <input type="date" name="fr" id="FR" required />
+        <label for="FE">Fecha de entrega:</label>
+        <input type="date" name="fe" id="FE" required />
+        <label for="HT">Hora de entrega:</label>
+        <input type="time" name="ht" id="HT" required />
+        <label for="MP">metodo de pago:</label>
+        <select name="mp" id="MP">
+          <option value="">----seleccione su forma de pago----</option>
+          <option value="Efectivo">Efectivo</option>
+          <option value="TD">Tarjeta de debito</option>
+          <option value="TC">tarjeta de Credito</option>
+          <option value="Transferencia">Transferencia</option>
+        </select>
+      </fieldset>
+      <button type="submit">Enviar</button>
+      <button type="reset">Borrar formulario</button>
+    </form>
+  </body>
+</html>
